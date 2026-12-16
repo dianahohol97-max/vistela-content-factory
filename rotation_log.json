@@ -850,9 +850,9 @@
       "last_hook": 8
     },
     "Save the Date - Frame Project - White .mp4": {
-      "last": "2026-12-04",
-      "count": 5,
-      "last_hook": 6
+      "last": "2026-12-16",
+      "count": 6,
+      "last_hook": 0
     },
     "Video 25-08-2026, 09 41 25.mov": {
       "last": "2026-09-20",
@@ -1042,9 +1042,9 @@
       "last_hook": 4
     },
     "Video 25-08-2026, 09 29 38.mov": {
-      "last": "2026-11-07",
-      "count": 1,
-      "last_hook": 2
+      "last": "2026-12-16",
+      "count": 2,
+      "last_hook": 5
     },
     "Video 25-08-2026, 09 29 52.mov": {
       "last": "2026-11-08",
@@ -1103,7 +1103,7 @@
     }
   },
   "hook_cursor": {
-    "tour": 6,
-    "phone": 4
+    "tour": 0,
+    "phone": 5
   }
 }
