@@ -880,9 +880,9 @@
       "last_hook": 2
     },
     "Video 15-07-2026, 21 56 14 (1).mp4": {
-      "last": "2026-12-07",
-      "count": 5,
-      "last_hook": 1
+      "last": "2026-12-19",
+      "count": 6,
+      "last_hook": 2
     },
     "Video 15-07-2026, 21 56 14.mp4": {
       "last": "2026-12-09",
@@ -1062,9 +1062,9 @@
       "last_hook": 6
     },
     "Video 25-08-2026, 09 38 42.mov": {
-      "last": "2026-11-10",
-      "count": 1,
-      "last_hook": 4
+      "last": "2026-12-19",
+      "count": 2,
+      "last_hook": 0
     },
     "Video 25-08-2026, 09 39 14.mov": {
       "last": "2026-11-12",
@@ -1113,7 +1113,7 @@
     }
   },
   "hook_cursor": {
-    "tour": 1,
-    "phone": 6
+    "tour": 2,
+    "phone": 0
   }
 }
