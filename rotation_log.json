@@ -850,9 +850,9 @@
       "last_hook": 8
     },
     "Save the Date - EMERALD - Swan Frame.mp4": {
-      "last": "2026-12-13",
-      "count": 6,
-      "last_hook": 5
+      "last": "2026-12-25",
+      "count": 7,
+      "last_hook": 6
     },
     "Video 25-08-2026, 09 31 06.mov": {
       "last": "2026-10-10",
@@ -1102,9 +1102,9 @@
       "last_hook": 3
     },
     "Video 25-08-2026, 09 25 09.mov": {
-      "last": "2026-11-17",
-      "count": 1,
-      "last_hook": 1
+      "last": "2026-12-25",
+      "count": 2,
+      "last_hook": 4
     },
     "Video 25-08-2026, 09 31 06.mov": {
       "last": "2026-11-18",
@@ -1133,7 +1133,7 @@
     }
   },
   "hook_cursor": {
-    "tour": 5,
-    "phone": 3
+    "tour": 6,
+    "phone": 4
   }
 }
